@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biokit"
+version = "0.1.0"
+description = "A toolkit for DNA, RNA and protein analysis"
+readme = "README.md"
+license = {text = "GPL-3.0-or-later"}
+
+dependencies = [
+  "numpy"
+]
+
+authors = [
+  {name = "Mkongamawe", email = "clement.mwagwabi@outlook.com"}
+]
+maintainers = [
+  {name = "Mkongamawe", email = "clement.mwagwabi@outlook.com"}
+]
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: GNU General Public License v3 or later",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Bio-Informatics"
+]
