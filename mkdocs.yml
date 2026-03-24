@@ -1,0 +1,30 @@
+site_name: Biokit Documentation
+theme:
+  name: material
+  palette: 
+    scheme: slate
+    primary: teal
+  features:
+    - content.code.copy
+    - navigation.expand
+    - navigation.sections
+    - toc.follow
+
+
+nav:
+  - Home: index.md
+  - DNA Analysis: dna_guide.md
+  - Protein Analysis: protein_guide.md
+  - API Reference: reference.md
+
+# plugins:
+#   options:
+#     docstring_style: sphinx
+#     - search
+#     - mkdocstrings
+plugins:
+  - mkdocstrings:
+      handlers:
+        python:
+          options:
+            docstring_style: sphinx

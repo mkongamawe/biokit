@@ -1,6 +1,23 @@
 import random
 
 class Dna:
+    """
+    A class for DNA sequence analysis
+
+    :param sequence: The DNA sequence
+    :type sequence: str
+
+    :Example:
+
+        >>> from biokit import Dna
+        >>> seq = Dna("ATTCGTAGGATC")
+        >>> print(seq)
+        ========= DNA SEQUENCE REPORT ==========
+        Length:     12 bp
+        Stability:  Unstable
+        Sequence:   ATTCGTAGGATC
+        ----------------------------------------
+    """
     # Codon table
     CODON_TABLE = {
         'TTT': 'F', 'TTC': 'F', 'TTA': 'L', 'TTG': 'L',
