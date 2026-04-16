@@ -52,7 +52,6 @@ class Rna:
     # TODO: Splice site identification site
     # TODO: Categorise the RNA, is it mRNA, tRNA, rRNA
     def find_hairpins(self, min_length: int = 3):
-        # [x]: Try and implement a function that finds hairpin regions
         """
         This function searches the RNA for regions where it forms a hairpin
 
