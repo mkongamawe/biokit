@@ -109,12 +109,15 @@ class Dna:
         """
         This function converts the DNA sequence to RNA by replacing all occurrences of "T" with "U".
         """
-        return self.sequence.replace("T", "U")
+        from .rna import Rna
+        rna_seq = self.sequence.replace("T", "U")
+        return Rna(rna_seq)
     
     def __complement(self):
         """
         This private function computes the complement of the DNA sequence by replacing "A" with "T", "T" with "A", "C" with "G", and "G" with "C".
         """
+        # TODO: Should the complement method be private?
         complement_map = {'A': 'T', 'T': 'A', 'C': 'G', 'G': 'C'}
         return ''.join(complement_map[base] for base in self.sequence)
     
@@ -124,7 +127,8 @@ class Dna:
         """
         complement_map = {'A': 'T', 'T': 'A', 'C': 'G', 'G': 'C'}
         complement = ''.join(complement_map[base] for base in self.sequence)
-        return complement[::-1]
+        rev_complement = complement[::-1]
+        return self.__class__(rev_complement)
     
     def kmer_generator(self, k:int):
         """
@@ -341,6 +345,7 @@ class Dna:
                 'best_orf': TranslationResult(best_orf_info)
             }
     def align_global(self, other, match=1, mismatch=-1, gap=-1):
+        # HACK: Perhaps implement this using Numpy arrays for better performance and cleaner code?
         """
         Performs a global sequence alignment using the Needleman-Wunsch algorithm.
         

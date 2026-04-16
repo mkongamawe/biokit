@@ -1,4 +1,5 @@
 from .dna import Dna
+from .rna import Rna
 from .protein import Protein
 
 __all__ = ['Dna', 'Protein']

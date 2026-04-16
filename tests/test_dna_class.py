@@ -1,6 +1,6 @@
 from biokit import Dna
 
-raw_seq = Dna.generate_seq(20)
+raw_seq = Dna.generate_seq(30)
 raw_seq2 = Dna.generate_seq(25)
 my_dna = Dna(raw_seq)
 my_dna2 = Dna(raw_seq2)

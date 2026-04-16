@@ -21,3 +21,4 @@ raw_seq = Dna.generate_seq(100)
 # Convert the sequence to a Dna object
 seq1 = Dna(raw_seq)
 print(seq1)
+```
